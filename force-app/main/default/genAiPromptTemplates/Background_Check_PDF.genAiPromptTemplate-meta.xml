@@ -1,0 +1,974 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_18</activeVersionIdentifier>
+    <description>The input pdfBase64 is a Base64-encoded PDF file.  You must: 1. Decode or interpret the content logically 2. Extract structured information from the document 3. Ignore encoding artifacts 4. Focus only on meaningful text content inside the PDF</description>
+    <developerName>Background_Check_PDF</developerName>
+    <masterLabel>Background Check PDF</masterLabel>
+    <overridable>false</overridable>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+You will analyze a Background Check PDF provided as Base64 content:
+
+{!$Input:pdfBase64}
+
+Task:
+1. Extract all relevant employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+Do not include explanations, markdown, or extra text.
+
+Return ONLY valid JSON:
+
+{
+ &quot;agencies&quot;: [
+ {
+  &quot;name&quot;: &quot;&quot;,
+  &quot;employment_history&quot;: [
+  {
+   &quot;company&quot;: &quot;&quot;,
+   &quot;role&quot;: &quot;&quot;,
+   &quot;dates&quot;: &quot;&quot;
+  }
+  ],
+  &quot;discrepancies&quot;: []
+ }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_1</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+You will analyze a Background Check PDF provided as Base64 content:
+
+{!$Input:pdfBase64}
+
+Task:
+1. Extract all relevant employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+Do not include explanations, markdown, or extra text.
+
+Return ONLY valid JSON:
+
+{
+ &quot;agencies&quot;: [
+ {
+  &quot;name&quot;: &quot;&quot;,
+  &quot;employment_history&quot;: [
+  {
+   &quot;company&quot;: &quot;&quot;,
+   &quot;role&quot;: &quot;&quot;,
+   &quot;dates&quot;: &quot;&quot;
+  }
+  ],
+  &quot;discrepancies&quot;: []
+ }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_2</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+You will analyze a Background Check PDF provided as Base64 content:
+
+{!$Input:pdfBase64}
+
+Task:
+1. Extract all relevant employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+Return ONLY valid JSON:
+{
+ &quot;agencies&quot;: [
+ {
+  &quot;name&quot;: &quot;&quot;,
+  &quot;employment_history&quot;: [
+  {
+   &quot;company&quot;: &quot;&quot;,
+   &quot;role&quot;: &quot;&quot;,
+   &quot;dates&quot;: &quot;&quot;
+  }
+  ],
+  &quot;discrepancies&quot;: []
+ }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_3</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+You will analyze a Background Check PDF provided as Base64 content:
+{
+{$input.pdfBase64}}
+
+Task:
+1. Extract all relevant employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+Return ONLY valid JSON:
+{
+ &quot;agencies&quot;: [
+ {
+  &quot;name&quot;: &quot;&quot;,
+  &quot;employment_history&quot;: [
+  {
+   &quot;company&quot;: &quot;&quot;,
+   &quot;role&quot;: &quot;&quot;,
+   &quot;dates&quot;: &quot;&quot;
+  }
+  ],
+  &quot;discrepancies&quot;: []
+ }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_4</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+A Background Check PDF has already been processed and analyzed using a Flow.
+
+You are given structured data from that analysis.
+
+DO NOT attempt to retrieve, extract, or access any document.
+DO NOT request contentDocumentId.
+
+Use ONLY the provided analysis results.
+
+Your tasks:
+1. Extract employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+After analysis, update the Case record using the Case Record Updates action.
+
+Return ONLY valid JSON:
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_5</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+A Background Check PDF has already been processed and analyzed using a Flow.
+
+You are given structured data from that analysis.
+
+DO NOT attempt to retrieve, extract, or access any document.
+DO NOT request contentDocumentId.
+
+Use ONLY the provided analysis results.
+
+Your tasks:
+1. Extract employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+After analysis, update the Case record using the Case Record Updates action.
+
+Return ONLY valid JSON:
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_6</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+A Background Check PDF has already been processed and analyzed using a Flow.
+
+You are given structured data from that analysis.
+
+DO NOT attempt to retrieve, extract, or access any document.
+DO NOT request contentDocumentId.
+
+Use ONLY the provided analysis results.
+
+Your tasks:
+1. Extract employment history
+2. Identify background check agencies
+3. Detect discrepancies or inconsistencies
+4. Do NOT assume missing data
+5. If unknown, return &quot;Unknown&quot;
+
+After analysis, update the Case record using the Case Record Updates action.
+
+Return ONLY valid JSON:
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>pdfText</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfText</masterLabel>
+            <referenceName>Input:pdfText</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_7</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Analyze the following background check text:
+
+
+{!$Input:pdfText}
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfBase64</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfBase64</masterLabel>
+            <referenceName>Input:pdfBase64</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>caseRecordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>caseRecordId</masterLabel>
+            <referenceName>Input:caseRecordId</referenceName>
+            <required>true</required>
+        </inputs>
+        <inputs>
+            <apiName>pdfText</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfText</masterLabel>
+            <referenceName>Input:pdfText</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_8</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Analyze the following background check text:
+{!$Input:pdfText}
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfText</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfText</masterLabel>
+            <referenceName>Input:pdfText</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>recordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>recordId</masterLabel>
+            <referenceName>Input:recordId</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_9</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Analyze the following background check text:
+{!$Input:pdfText}
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>pdfText</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfText</masterLabel>
+            <referenceName>Input:pdfText</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>recordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>recordId</masterLabel>
+            <referenceName>Input:recordId</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>Case</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Case</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_10</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Analyze the following background check text:
+{!$Input:flowResponse}
+
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+&quot;recordId&quot;: {!$Input:recordId}&quot;,
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>recordId</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>recordId</masterLabel>
+            <referenceName>Input:recordId</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>Case</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Case</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_11</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Analyze the following background check text:
+{!$Input:flowResponse}
+
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>Case</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Case</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_12</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Input is RAW PDF base64. Treat it as unreadable unless decoding externally is available.
+
+Analyze the following background check text:
+{!$Input:flowResponse}
+
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>Case</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Case</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_13</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Input is RAW PDF base64. Treat it as unreadable unless decoding externally is available.
+
+Analyze the following background check text:
+
+
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>pdfText</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_14</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Input is RAW PDF base64. Treat it as unreadable unless decoding externally is available.
+
+Analyze the following background check text:
+
+{!$Input:flowResponse}
+
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_15</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Input is RAW PDF base64. Treat it as unreadable unless decoding externally is available.
+
+Analyze the following background check text:
+
+{!$Input:flowResponse}
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>analysisResult</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>analysisResult</masterLabel>
+            <referenceName>Input:analysisResult</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_16</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Input is RAW PDF base64. Treat it as unreadable unless decoding externally is available.
+
+Analyze the following background check text:
+
+{!$Input:flowResponse}
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_17</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a case analysis agent.
+
+Analyze the following background check text:
+
+{!$Input:Case.Extracted_PDF_Text_c__c}
+
+Extract:
+1. Employment history
+2. Background check agencies
+3. Discrepancies
+
+Do NOT assume missing info.
+
+Return ONLY JSON:
+
+{
+ &quot;agencies&quot;: [
+  {
+   &quot;name&quot;: &quot;&quot;,
+   &quot;employment_history&quot;: [
+    {
+     &quot;company&quot;: &quot;&quot;,
+     &quot;role&quot;: &quot;&quot;,
+     &quot;dates&quot;: &quot;&quot;
+    }
+   ],
+   &quot;discrepancies&quot;: []
+  }
+ ]
+}
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>flowResponse</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>flowResponse</masterLabel>
+            <referenceName>Input:flowResponse</referenceName>
+            <required>false</required>
+        </inputs>
+        <inputs>
+            <apiName>Case</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Case</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>false</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultBedrockAnthropicClaude45Sonnet</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>QC4aY2Gif8/2xTjgg+ihfbvUASepBHu8oPzCxhiMXzI=_18</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>
