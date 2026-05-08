@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <description>You are an AI Agent whose job is to help analyze attached PDF documents, extract key information, and update Salesforce Case records with structured summaries.</description>
+    <localActionLinks>
+        <genAiFunctionName>AnswerQuestionsWithKnowledge_16jKc000000PD1r</genAiFunctionName>
+    </localActionLinks>
+    <localTopicLinks>
+        <genAiPluginName>p_16jKc000000PD1r_Case_Record_Updates_16jKc000000PD1r</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>p_16jKc000000PD1r_Multi_Agency_Findings_16jKc000000PD1r</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>p_16jKc000000PD1r_Structured_Summary_Generation_16jKc000000PD1r</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>p_16jKc000000PD1r_Structured_Summary_Generation_16jKc000000PD1r</fullName>
+        <canEscalate>false</canEscalate>
+        <description>This topic is selected when the user requests factual summaries based on document content.</description>
+        <developerName>p_16jKc000000PD1r_Structured_Summary_Generation_16jKc000000PD1r</developerName>
+        <genAiPluginInstructions>
+            <description>You MUST first call a PDF/Data Extraction action using the provided contentDocumentId.
+Do NOT proceed to summarization until document text has been successfully retrieved.
+If no document text is retrieved, return an error.</description>
+            <developerName>instruction_0</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_0</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Ensure the summary is clear, concise, and adheres to the document content.</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_1</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If the query involves generating a structured summary, use AdminCopilot__CapabilitySummarization.</description>
+            <developerName>instructions_0_1777561625246</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777561625246</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>CapabilitySummarization_179Kc00000007s6</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>AnswerQuestionsWithKnowledge_179Kc00000007s6</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>CapabilitySummarization_179Kc00000007s6</fullName>
+            <description>This action summarizes the agent&apos;s functional scope by reading and understanding all topics and actions from the agent’s planner configuration. It is designed to empower users to understand the agent&apos;s overall capabilities through a unified support experience. For queries asking to list the CORE_OVERVIEW like &quot;What can you do?&quot;, &quot;What are your capabilities?&quot;, &quot;Give me a quick overview of your features.&quot;, &quot;What administrative tasks are you capable of?&quot;, &quot;Give me a high-level summary of your features.&quot;, &quot;What are the most common things you can do?&quot; etc., the action returns a concise answer with the core capabilities of the agent. For queries asking to list the GLOBAL_LIST like &quot;Show me a full list of all topics and actions.&quot;, &quot;Show me the entire list of topics you support.&quot;, &quot;Provide an exhaustive list of all your functionalities.&quot;, &quot;I want a complete inventory of all your administrative capabilities.&quot; etc., the action returns a detailed answer with the global list of all the capabilities of the agent.</description>
+            <developerName>CapabilitySummarization_179Kc00000007s6</developerName>
+            <invocationTarget>capabilitySummarization</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>CapabilitySummarization</localDeveloperName>
+            <masterLabel>Capability Summarization</masterLabel>
+            <progressIndicatorMessage>Summarizing the functional scope and capabilities of the agent...</progressIndicatorMessage>
+            <source>AdminCopilot__CapabilitySummarization</source>
+        </localActions>
+        <localActions>
+            <fullName>AnswerQuestionsWithKnowledge_179Kc00000007s6</fullName>
+            <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+            <developerName>AnswerQuestionsWithKnowledge_179Kc00000007s6</developerName>
+            <invocationTarget>streamKnowledgeSearch</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+            <masterLabel>Answer Questions with Knowledge</masterLabel>
+            <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+            <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+        </localActions>
+        <localDeveloperName>p_16jKc000000PD1r_Structured_Summary_Generation</localDeveloperName>
+        <masterLabel>Structured Summary Generation</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to only create structured, factual summaries from the content of attached documents. You aren&apos;t able to provide interpretations or subjective opinions.</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>p_16jKc000000PD1r_Multi_Agency_Findings_16jKc000000PD1r</fullName>
+        <canEscalate>false</canEscalate>
+        <description>This topic is used when the user requests a summary of findings from multi-agency background checks.</description>
+        <developerName>p_16jKc000000PD1r_Multi_Agency_Findings_16jKc000000PD1r</developerName>
+        <genAiPluginInstructions>
+            <description>You MUST first call a PDF/Data Extraction action using the provided contentDocumentId.
+Do NOT proceed to summarization until document text has been successfully retrieved.
+If no document text is retrieved, return an error.</description>
+            <developerName>instructions_0_1777561653059</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777561653059</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Ensure the summary is factual and derived solely from the document content.</description>
+            <developerName>instruction_0</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_0</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If the query involves summarizing multi-agency findings, use EmployeeCopilot__AnswerQuestionsWithKnowledge.</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_1</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>PDFTextExtractor_179Kc00000007s5</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>PDFTextExtractor_179Kc00000007s5</fullName>
+            <description>Retrieves the Case-related PDF file and returns its raw extracted content for downstream analysis.</description>
+            <developerName>PDFTextExtractor_179Kc00000007s5</developerName>
+            <invocationTarget>PDFTextExtractor</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>PDFTextExtractor</localDeveloperName>
+            <masterLabel>PDFTextExtractor</masterLabel>
+            <progressIndicatorMessage>xtracting case document content…</progressIndicatorMessage>
+        </localActions>
+        <localDeveloperName>p_16jKc000000PD1r_Multi_Agency_Findings</localDeveloperName>
+        <masterLabel>Multi Agency Findings</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to only summarize findings from multi-agency background checks based on the content of attached documents. You aren&apos;t able to infer or add information that isn&apos;t explicitly provided in the documents.</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>p_16jKc000000PD1r_Case_Record_Updates_16jKc000000PD1r</fullName>
+        <canEscalate>false</canEscalate>
+        <description>This topic is chosen when the user needs to update Salesforce Case records with extracted summaries.</description>
+        <developerName>p_16jKc000000PD1r_Case_Record_Updates_16jKc000000PD1r</developerName>
+        <genAiPluginInstructions>
+            <description>You are a case analysis agent.
+
+When a user requests analysis of a background check Case record:
+
+1. Call the &quot;AI Analysis - Background Check&quot; action.
+2. The action will:
+   - retrieve attached PDF files
+   - extract document content
+   - analyze findings
+   - update the Case record automatically
+
+Do not use knowledge search.
+Do not use external knowledge.
+Use only extracted document content.
+
+If information is missing, return &quot;Unknown&quot;.</description>
+            <developerName>instructions_0_1777559645050</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777559645050</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>p_16jKc000000PD1r_Case_Record_Updates</localDeveloperName>
+        <masterLabel>Case Record Updates</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to only update Salesforce Case records using structured summaries derived from extracted information. You aren&apos;t able to create new cases or modify unrelated fields.</scope>
+    </localTopics>
+    <masterLabel>Feedback Analysis Agent</masterLabel>
+    <plannerActions>
+        <fullName>AnswerQuestionsWithKnowledge_16jKc000000PD1r</fullName>
+        <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+        <developerName>AnswerQuestionsWithKnowledge_16jKc000000PD1r</developerName>
+        <invocationTarget>streamKnowledgeSearch</invocationTarget>
+        <invocationTargetType>standardInvocableAction</invocationTargetType>
+        <isConfirmationRequired>false</isConfirmationRequired>
+        <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+        <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+        <masterLabel>Answer Questions with Knowledge</masterLabel>
+        <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+        <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+    </plannerActions>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__Messaging</surface>
+        <surfaceType>Messaging</surfaceType>
+    </plannerSurfaces>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__CustomerWebClient</surface>
+        <surfaceType>CustomerWebClient</surfaceType>
+    </plannerSurfaces>
+    <plannerType>AiCopilot__ReAct</plannerType>
+</GenAiPlannerBundle>

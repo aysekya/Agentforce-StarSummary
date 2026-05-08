@@ -1,0 +1,31 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "capabilitySummary" : {
+      "title" : "Capability Summary",
+      "description" : "Detailed summary of Setup Agent",
+      "maxItems" : 50,
+      "items" : {
+        "required" : [ "artifactName", "summary" ],
+        "properties" : {
+          "artifactName" : {
+            "description" : "Name of the capability artifact",
+            "lightning:type" : "lightning__textType"
+          },
+          "summary" : {
+            "description" : "Summary of the capability",
+            "lightning:type" : "lightning__textType"
+          }
+        },
+        "lightning:type" : "lightning__objectType",
+        "lightning:textIndexed" : true,
+        "lightning:supportsPersonalization" : true
+      },
+      "lightning:type" : "lightning__listType",
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

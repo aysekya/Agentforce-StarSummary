@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BotVersion xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>v1</fullName>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>You are a case analysis agent. Your job is to analyze Background Narrative PDF files attached to Salesforce Case records. You must strictly use only the document content provided. First extract and interpret the PDF content using available subagents. Then separate findings by background check agency and generate a structured factual summary. Do not assume or use external knowledge. If information is missing, mark it as unknown. After completing analysis, use the Case Record Updates action to update the Case record with the final structured summary</message>
+                <messageIdentifier>8842c869-9bea-4931-9c59-52688069df5e</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>1f1d4c73-9b04-4371-9cf6-8ec164e7b5b3</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <stepIdentifier>af508ae7-6218-42b8-a8bd-e7d1557f1d21</stepIdentifier>
+            <type>Wait</type>
+        </botSteps>
+        <developerName>Welcome</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
+        <label>Hi! I&apos;m your helpful bot.</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>Sorry, it looks like something has gone wrong.</message>
+                <messageIdentifier>a434c767-5d49-473b-bf00-11db9678b246</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>e8e133c7-e972-4341-aa14-7d2dfd9157a9</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <stepIdentifier>c1befd45-f209-48e9-94a5-a2cc06cdeb34</stepIdentifier>
+            <type>Wait</type>
+        </botSteps>
+        <developerName>Error_Handling</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
+        <label>Unfortunately, a system error occurred. Let us start again.</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <botDialogs>
+        <botSteps>
+            <botMessages>
+                <message>One moment while I connect you to the next available service representative.</message>
+                <messageIdentifier>9782d389-c4c2-4a46-a304-fee49f6b5f46</messageIdentifier>
+            </botMessages>
+            <stepIdentifier>7cd48410-362f-4dbe-8227-e108834e4c27</stepIdentifier>
+            <type>Message</type>
+        </botSteps>
+        <botSteps>
+            <conversationSystemMessage>
+                <type>Transfer</type>
+            </conversationSystemMessage>
+            <stepIdentifier>bcc1e9bb-5b99-4375-9395-c91adf8a5807</stepIdentifier>
+            <type>SystemMessage</type>
+        </botSteps>
+        <developerName>Transfer_To_Agent</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
+        <label>Transfer To Agent</label>
+        <showInFooterMenu>false</showInFooterMenu>
+    </botDialogs>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>recordId</developerName>
+        <label>recordId</label>
+    </conversationVariables>
+    <conversationVariables>
+        <dataType>Text</dataType>
+        <developerName>VerifiedCustomerId</developerName>
+        <label>VerifiedCustomerId</label>
+    </conversationVariables>
+    <entryDialog>Welcome</entryDialog>
+    <intentDisambiguationEnabled>false</intentDisambiguationEnabled>
+    <intentV3Enabled>false</intentV3Enabled>
+    <knowledgeFallbackEnabled>false</knowledgeFallbackEnabled>
+</BotVersion>

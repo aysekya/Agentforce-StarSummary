@@ -1,0 +1,15 @@
+{
+  "required" : [ "userUtterance" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "userUtterance" : {
+      "title" : "User Utterance",
+      "description" : "A concise information oriented utterance used to summarize the functional capabilities of the agent. This input enables the agent to parse the intent and identify whether the request pertains to a core overview or a global list of the Setup Agent's capabilities.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}
